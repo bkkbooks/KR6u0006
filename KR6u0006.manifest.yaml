@@ -28,9 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0006_000.yaml, hash: 'sha256:fbf27e7e757c78d1a613c3c4b31853a937f08ae22ee47820f77d60ea4aff7859'}
-  - {seq: 1, filename: KR6u0006_001.yaml, hash: 'sha256:1c5abe182bef392a71fc02d5dcb93f432b40c385a528581c6653156d1812fbcc'}
+  - {seq: 1, filename: KR6u0006_001.yaml, hash: 'sha256:3f92aebc8ad205a739a6343edab1e23f239d3b369a8a3ba6f228242423a0c71c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6u0006_001.markers.yaml, hash: 'sha256:6ea85c3baac44c9a9dc3a14f8d3985046bb563e88a2a4b136edc4eaaf4409d85'}
+  - {seq: 0, role: markers, filename: assets/KR6u0006_000.markers.yaml, hash: 'sha256:3a0ccce7161107e8bc0432cea8143aacdd90b746ff9469d45a43de531057a639'}
+  - {seq: 1, role: markers, filename: assets/KR6u0006_001.markers.yaml, hash: 'sha256:b3074756e233aff2386f41c62c6f4d21e062b860479c95b2a603ad75241301ac'}
 table_of_contents:
 - ref:
     seq: 1
@@ -42,7 +43,4 @@ table_of_contents:
   label: 佛說像法決疑經
   type: juan
   level: 1
-hash: sha256:43e825444de1143abd7c7e1329be9ece83093114a09c8ece48ddea8dcb030016
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:cd92f286a7556d48399f11f8a26094fa09cbcf34ba40f91073f983ea6d210aba
