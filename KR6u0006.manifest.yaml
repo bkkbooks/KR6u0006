@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6u0006/v1
 canonical_location: https://kanripo.org/bkk/KR6u0006/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 像法決疑經
   identifiers:
@@ -28,10 +28,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6u0006_000.yaml, hash: 'sha256:fbf27e7e757c78d1a613c3c4b31853a937f08ae22ee47820f77d60ea4aff7859'}
-  - {seq: 1, filename: KR6u0006_001.yaml, hash: 'sha256:3f92aebc8ad205a739a6343edab1e23f239d3b369a8a3ba6f228242423a0c71c'}
+  - {seq: 1, filename: KR6u0006_001.yaml, hash: 'sha256:bf074411c93d408e256b9300f0d521286044af83842af2be08abedc91e80e022'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6u0006_000.markers.yaml, hash: 'sha256:3a0ccce7161107e8bc0432cea8143aacdd90b746ff9469d45a43de531057a639'}
-  - {seq: 1, role: markers, filename: assets/KR6u0006_001.markers.yaml, hash: 'sha256:b3074756e233aff2386f41c62c6f4d21e062b860479c95b2a603ad75241301ac'}
+  - {seq: 1, role: markers, filename: assets/KR6u0006_001.markers.yaml, hash: 'sha256:2fff4f573c2bf4307cb40c0d63bf6f21d2f0dba1bd2b91ac59b63fd82dbee25c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -43,4 +43,7 @@ table_of_contents:
   label: 佛說像法決疑經
   type: juan
   level: 1
-hash: sha256:cd92f286a7556d48399f11f8a26094fa09cbcf34ba40f91073f983ea6d210aba
+hash: sha256:44829dd606164c2c7fb3571bd6f0ca077cfa7525d3c0bb44d07e41e8cf14d433
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
